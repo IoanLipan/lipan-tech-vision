@@ -100,6 +100,19 @@ export const projects = [
 		workRelated: true,
 	},
 	{
+		id: 17,
+		title: 'Time World Map',
+		description: '7,000 years of empires on one interactive map',
+		descriptionExpanded:
+			"A free historical atlas I built, in English and Romanian. Drag the slider through 48 maps from 5000 BC to 2010, press play to watch borders shift, or tap any territory for its story, its area and how it grew or shrank. There's also a ranking that compares 30 empires head to head. Plain JavaScript and D3 draw the map on canvas, and a small Node.js script builds a page in both languages for 84 empires and peoples, so they can be found on Google.",
+		technologies: ['JavaScript', 'D3.js', 'TopoJSON', 'Node.js', 'Vercel'],
+		category: 'Web Development',
+		image: '/images/projects/time_world_map_cover.webp',
+		screenshot: '/images/projects/time_world_map.webp',
+		imageMobile: '/images/projects/time_world_map_mobile.webp',
+		url: 'https://time-world-map.vercel.app/en/',
+	},
+	{
 		id: 15,
 		title: 'IG Tracker',
 		description: 'See who unfollowed you, straight from your Instagram export',
@@ -226,7 +239,7 @@ export const projects = [
 
 export const isLive = (project) => Boolean(project.url) && project.url !== '#'
 
-const featuredIds = [16, 14, 4, 6, 2, 11, 3]
+const featuredIds = [16, 14, 4, 6, 2, 11, 3, 17]
 
 export const getFeaturedProjects = () => featuredIds.map((id) => projects.find((p) => p.id === id))
 
